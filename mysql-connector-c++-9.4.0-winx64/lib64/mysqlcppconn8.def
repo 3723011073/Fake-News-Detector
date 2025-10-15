@@ -1,0 +1,6 @@
+Microsoft (R) COFF/PE Dumper Version 14.44.35217.0
+Copyright (C) Microsoft Corporation.  All rights reserved.
+
+
+Dump of file mysqlcppconn8.dll
+LINK : fatal error LNK1181: cannot open input file 'mysqlcppconn8.dll'
